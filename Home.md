@@ -1,1 +1,1 @@
-Welcome to the coreboot-builder-scripts wiki!
+[Template to add new device](https://github.com/Thrilleratplay/coreboot-builder-scripts/wiki/Template-for-new-device)
